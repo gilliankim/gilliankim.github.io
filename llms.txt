@@ -3,6 +3,7 @@
 > Dr. Gilhyun (Gillian) Kim is an arts engaged scholar focused on public accessibility to the arts, cultural policy, arts management, and arts education leadership.
 
 ## Profile and research
+- [ORCID: 0009-0006-9656-4872](https://orcid.org/0009-0006-9656-4872)
 - [About and education](https://gilliankim.github.io/#about)
 - [Overview of research](https://gilliankim.github.io/#research)
 - [Current research works](https://gilliankim.github.io/#current-research)
